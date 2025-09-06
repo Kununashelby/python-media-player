@@ -1,0 +1,53 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.pyc
+*.pyd
+*.pyo
+
+# Distributions
+dist/
+build/
+*.egg-info/
+
+# Installer logs
+*.log
+
+# Virtual environment
+venv/
+.venv/
+
+# Editor-specific files
+.vscode/
+.idea/
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# dotenv files
+.env
+
+# Audio files (if generated or temporary)
+*.mp3
+*.wav
+*.ogg
+
+# Playlist files (if generated or temporary)
+*.m3u
+*.m3u8
+
+# Database files (if used, e.g., SQLite)
+*.db
+*.sqlite
+*.sqlite3
+
+# Log files
+*.log
+
+# Configuration files (if sensitive or user-specific)
+config.ini
+settings.json
+
+# Any other temporary or generated files
+tmp/
+temp/

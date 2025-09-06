@@ -1,0 +1,6 @@
+pygame
+python-vlc
+tkinterdnd2
+requests
+pytest
+# Additional dependencies for testing
